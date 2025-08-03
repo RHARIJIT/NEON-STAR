@@ -1,0 +1,36 @@
+* {
+  color: aqua;
+  text-shadow: 17px 10px 15px rgb(16, 173, 173);
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+html {
+background-color: black;
+}
+header{
+    text-align-last: center;
+}
+.Target {
+  border:2px solid aqua;
+  border-radius: 35px;
+  outline: 5px solid aqua;
+  outline-offset: -10px ;
+  padding: 40px;
+  margin: 25px;
+  box-shadow:11px 13px 11px 3px rgb(16, 173, 173);
+  height: 10vw;
+  background-color: black; 
+  /* box-sizing: border-box;
+  display: inline-block;
+  width: 300px; */
+}
+
+
+.textdec {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: 30px;
+  font-weight: 200;
+  color: aqua;
+  text-shadow: 17px 10px 15px rgb(16, 173, 173);
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
